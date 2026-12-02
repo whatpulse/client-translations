@@ -164,7 +164,7 @@
     </message>
     <message>
         <location filename="../interface/AccountTab.cpp" line="439"/>
-        <source>You can&apos;t change your password inside the client. Please log out and log back in with the same email address and computer name to change your password in this client. Your stats will be preserved if you use the same details.</source>
+        <source>You can't change your password inside the client. Please log out and log back in with the same email address and computer name to change your password in this client. Your stats will be preserved if you use the same details.</source>
         <translation>U kunt uw wachtwoord in de client niet wijzigen. Log uit en log opnieuw in met hetzelfde e-mailadres en computernaam om je wachtwoord in deze client te wijzigen. Uw statistieken zullen bewaard blijven als u dezelfde gegevens gebruikt.</translation>
     </message>
     <message>
@@ -194,7 +194,7 @@
     </message>
     <message>
         <location filename="../interface/AccountTab.cpp" line="479"/>
-        <source>Successfully started a backup. It&apos;ll run in the background, and will take a few minutes.</source>
+        <source>Successfully started a backup. It'll run in the background, and will take a few minutes.</source>
         <translation>Er is met succes een back-up gestart. Deze wordt op de achtergrond uitgevoerd en zal een paar minuten duren.</translation>
     </message>
 </context>
@@ -318,7 +318,7 @@
     </message>
     <message>
         <location filename="../application.cpp" line="327"/>
-        <source>Couldn&apos;t detect any system tray on this system, and I need that to run.</source>
+        <source>Couldn't detect any system tray on this system, and I need that to run.</source>
         <translation>Ik kon geen system tray ontdekken op dit systeem, en ik heb dat nodig om te draaien.</translation>
     </message>
     <message>
@@ -350,7 +350,7 @@ Please check that both programs are the same version.</source>
         <translation>Kan de statistiekendatabase die door het verzamelproces is opgegeven niet openen:
 %1
 
-Controleer of beide programma&apos;s dezelfde versie hebben.</translation>
+Controleer of beide programma's dezelfde versie hebben.</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="1415"/>
@@ -416,22 +416,22 @@ Controleer of beide programma&apos;s dezelfde versie hebben.</translation>
         <translation>Uptime</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2400"/>
+        <location filename="../application.cpp" line="2395"/>
         <source>The collector did not confirm the data move. It may still be running in the background. The previous mode has been kept; please try again in a moment.</source>
         <translation>Het verzamelproces heeft de gegevensverplaatsing niet bevestigd. Mogelijk wordt het nog op de achtergrond uitgevoerd. De vorige modus is behouden; probeer het zo meteen opnieuw.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2406"/>
+        <location filename="../application.cpp" line="2401"/>
         <source>Moving the data files failed. Check write permissions on the destination. The previous mode has been kept.</source>
         <translation>Het verplaatsen van de gegevensbestanden is mislukt. Controleer de schrijfrechten voor de bestemmingsmap. De vorige modus is behouden.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3475"/>
+        <location filename="../application.cpp" line="3470"/>
         <source>Try again</source>
         <translation>Opnieuw proberen</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3475"/>
+        <location filename="../application.cpp" line="3470"/>
         <source>Quit</source>
         <translation>Afsluiten</translation>
     </message>
@@ -471,47 +471,47 @@ Controleer of beide programma&apos;s dezelfde versie hebben.</translation>
         <translation>Niet ingelogd!</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="1939"/>
+        <location filename="../application.cpp" line="1934"/>
         <source>Send feedback</source>
         <translation>Feedback versturen</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2087"/>
+        <location filename="../application.cpp" line="2082"/>
         <source>Pulsing Disabled!</source>
         <translation>Pulsing Uitgeschakeld!</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2088"/>
-        <source>The setting &quot;Work Offline&quot; is enabled. This prevents the client from going online, which includes pulsing. Disable that setting and you can pulse again.</source>
-        <translation>De instelling &quot;Offline werken&quot; is ingeschakeld. Dit voorkomt dat de client online gaat, wat pulsen inhoudt. Zet die instelling uit en je kunt weer pulsen.</translation>
+        <location filename="../application.cpp" line="2083"/>
+        <source>The setting "Work Offline" is enabled. This prevents the client from going online, which includes pulsing. Disable that setting and you can pulse again.</source>
+        <translation>De instelling "Offline werken" is ingeschakeld. Dit voorkomt dat de client online gaat, wat pulsen inhoudt. Zet die instelling uit en je kunt weer pulsen.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2350"/>
+        <location filename="../application.cpp" line="2345"/>
         <source>You have enabled Portable Mode. This should only be used when placing WhatPulse on a portable media, like an USB drive.
 Do you want to continue?</source>
         <translation>Je hebt de draagbare modus ingeschakeld. Deze moet alleen worden gebruikt wanneer WhatPulse op een draagbaar medium wordt geplaatst, zoals een USB-stick.
 Wilt u doorgaan?</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2354"/>
-        <location filename="../application.cpp" line="2399"/>
-        <location filename="../application.cpp" line="2405"/>
-        <location filename="../application.cpp" line="2420"/>
+        <location filename="../application.cpp" line="2349"/>
+        <location filename="../application.cpp" line="2394"/>
+        <location filename="../application.cpp" line="2400"/>
+        <location filename="../application.cpp" line="2415"/>
         <source>Portable Mode</source>
         <translation>Draagbare Modus</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2421"/>
+        <location filename="../application.cpp" line="2416"/>
         <source>I rearranged some database files and need to restart myself, see you in a bit!</source>
         <translation>Ik heb wat databasebestanden verhuist en moet mezelf opnieuw opstarten, ik zie je zo!</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3713"/>
+        <location filename="../application.cpp" line="3708"/>
         <source>Browser extension connection</source>
         <translation>Browserextensieverbinding</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3715"/>
+        <location filename="../application.cpp" line="3710"/>
         <source>%1 browser extension wants to connect.</source>
         <translation>%1 browserextensie wil verbinden.</translation>
     </message>
@@ -772,8 +772,8 @@ Wilt u doorgaan?</translation>
     </message>
     <message>
         <location filename="../interface/windows/applicationssyncwindow.cpp" line="828"/>
-        <source>&apos;%1&apos; has been marked for re-upload. It can take up to 15 minutes for the application to be synced again.</source>
-        <translation>&apos;%1&apos; is gemarkeerd voor opnieuw uploaden. Het kan tot 15 minuten duren voordat de applicatie opnieuw is gesynchroniseerd.</translation>
+        <source>'%1' has been marked for re-upload. It can take up to 15 minutes for the application to be synced again.</source>
+        <translation>'%1' is gemarkeerd voor opnieuw uploaden. Het kan tot 15 minuten duren voordat de applicatie opnieuw is gesynchroniseerd.</translation>
     </message>
 </context>
 <context>
@@ -848,8 +848,8 @@ Wilt u doorgaan?</translation>
         <location filename="../appcore/CollectorStartupError.cpp" line="129"/>
         <source>WhatPulse started its background program (whatpulse-collector), but it did not respond within %n second(s). It may have stopped because of an error, or your computer may be very busy.</source>
         <translation>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+            <numerusform/>
+            <numerusform/>
         </translation>
     </message>
     <message>
@@ -967,8 +967,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../util/database.cpp" line="656"/>
-        <source>The database &apos;%1&apos; is read-only. WhatPulse cannot store any statistics until you fix this problem.</source>
-        <translation>De database &apos;%1&apos; is alleen-lezen. WhatPulse kan geen statistieken opslaan totdat je dit probleem hebt opgelost.</translation>
+        <source>The database '%1' is read-only. WhatPulse cannot store any statistics until you fix this problem.</source>
+        <translation>De database '%1' is alleen-lezen. WhatPulse kan geen statistieken opslaan totdat je dit probleem hebt opgelost.</translation>
     </message>
     <message>
         <location filename="../util/database.cpp" line="699"/>
@@ -1025,7 +1025,7 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/windows/DatabaseBackupWindow.cpp" line="42"/>
-        <source>Hi there! According to my records, it&apos;s been &lt;b&gt;%1&lt;/b&gt; days since your last online database backup. Please take a minute and do so now. This window will close automatically when I&apos;m done.</source>
+        <source>Hi there! According to my records, it's been &lt;b&gt;%1&lt;/b&gt; days since your last online database backup. Please take a minute and do so now. This window will close automatically when I'm done.</source>
         <translation>Hallo daar! Volgens mijn gegevens is het &lt;b&gt;%1&lt;/b&gt; dagen geleden sinds uw laatste online database back-up. Neem even de tijd en doe dat nu. Dit venster zal automatisch sluiten als ik klaar ben.</translation>
     </message>
     <message>
@@ -1057,7 +1057,7 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/windows/DatabaseBackupWindow.cpp" line="172"/>
-        <source>Sorry, the online backup feature is for Premium members only. There&apos;s more information here: https://whatpulse.org/premium</source>
+        <source>Sorry, the online backup feature is for Premium members only. There's more information here: https://whatpulse.org/premium</source>
         <translation>Sorry, de online backup functie is alleen voor Premium leden. Meer informatie vindt u hier: https://whatpulse.org/premium</translation>
     </message>
     <message>
@@ -1067,7 +1067,7 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/windows/DatabaseBackupWindow.cpp" line="183"/>
-        <source>Sorry, the website gave an error preparing for your backup. Please try again later. Here&apos;s the error: %1</source>
+        <source>Sorry, the website gave an error preparing for your backup. Please try again later. Here's the error: %1</source>
         <translation>Sorry, de website gaf een fout bij het voorbereiden van uw back-up. Probeer het later nog eens. Hier is de fout: %1</translation>
     </message>
     <message>
@@ -1111,17 +1111,17 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../facts.cpp" line="406"/>
-        <source>You&apos;ve typed the most on &lt;b&gt;%VAR2:date%&lt;/b&gt; (%VAR1:int% keys!)</source>
+        <source>You've typed the most on &lt;b&gt;%VAR2:date%&lt;/b&gt; (%VAR1:int% keys!)</source>
         <translation>Je hebt de meeste toetsaanslagen op &lt;b&gt;%VAR2:date%&lt;/b&gt; (%VAR1:int% toetsen!)</translation>
     </message>
     <message>
         <location filename="../facts.cpp" line="421"/>
-        <source>You&apos;ve clicked the most inside application &lt;b&gt;%VAR1:appname%&lt;/b&gt;! (%VAR2:int% clicks)</source>
+        <source>You've clicked the most inside application &lt;b&gt;%VAR1:appname%&lt;/b&gt;! (%VAR2:int% clicks)</source>
         <translation>Je hebt het meeste geklikt binnen &lt;b&gt;%VAR1:appname%&lt;/b&gt;! (%VAR2:int% kliks)</translation>
     </message>
     <message>
         <location filename="../facts.cpp" line="435"/>
-        <source>You&apos;ve typed the most inside application &lt;b&gt;%VAR1:appname%&lt;/b&gt;! (%VAR2:int% keys)</source>
+        <source>You've typed the most inside application &lt;b&gt;%VAR1:appname%&lt;/b&gt;! (%VAR2:int% keys)</source>
         <translation>Je hebt het meeste getypt binnen &lt;b&gt;%VAR1:appname%&lt;/b&gt;! (%VAR2:int% toetsaanslagen)</translation>
     </message>
     <message>
@@ -1236,7 +1236,7 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../facts.cpp" line="802"/>
-        <source>You&apos;ve rebooted your computer &lt;b&gt;%VAR1:int%&lt;/b&gt; times.</source>
+        <source>You've rebooted your computer &lt;b&gt;%VAR1:int%&lt;/b&gt; times.</source>
         <translation>Je hebt je computer &lt;b&gt;%VAR1:int%&lt;/b&gt; keer herstart.</translation>
     </message>
     <message>
@@ -1266,386 +1266,218 @@ Controleer uw permissies op: %2</translation>
 <context>
     <name>FeedbackWindow</name>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="52"/>
-        <source>Not sure</source>
-        <translation>Weet ik niet</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="181"/>
-        <source>Kind of feedback</source>
-        <translation>Soort feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="182"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="406"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="407"/>
-        <source>Report a problem</source>
-        <translation>Een probleem melden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="183"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="423"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="424"/>
-        <source>Suggest a feature</source>
-        <translation>Een functie voorstellen</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="184"/>
-        <source>Other feedback</source>
-        <translation>Overige feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="213"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="220"/>
         <source>you@example.com</source>
         <translation>jij@voorbeeld.nl</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="214"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="221"/>
         <source>Email address for replies</source>
         <translation>E-mailadres voor reacties</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="219"/>
-        <source>&amp;Email address</source>
-        <translation>&amp;E-mailadres</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="236"/>
-        <source>Descriptions can be up to %1 characters, so the rest was left out.</source>
-        <translation>Beschrijvingen mogen maximaal %1 tekens bevatten. De rest is daarom weggelaten.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="255"/>
-        <source>How much would this feature help you?</source>
-        <translation>Hoeveel zou deze functie u helpen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="257"/>
-        <source>How much would this &amp;help you?</source>
-        <translation>Hoeveel zou dit u &amp;helpen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="263"/>
-        <source>Diagnostics to include</source>
-        <translation>Diagnostische gegevens om mee te sturen</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="267"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="336"/>
         <source>Log files</source>
         <translation>Logbestanden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="274"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="342"/>
         <source>Statistics database</source>
         <translation>Statistiekendatabase</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="295"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="242"/>
         <source>Upload progress</source>
         <translation>Voortgang van uploaden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="303"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="915"/>
-        <source>Cancel</source>
-        <translation>Annuleren</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="313"/>
-        <source>Send</source>
-        <translation>Verzenden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="341"/>
-        <source>Tray icon</source>
-        <translation>Systeemvakpictogram</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="342"/>
-        <source>Geek Window</source>
-        <translation>Geek Venster</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="343"/>
-        <source>Other</source>
-        <translation>Anders</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="348"/>
-        <source>Nice to have</source>
-        <translation>Zou handig zijn</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="350"/>
-        <source>Important to me</source>
-        <translation>Belangrijk voor mij</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="352"/>
-        <source>I can&apos;t use WhatPulse well without it</source>
-        <translation>Zonder dit kan ik WhatPulse niet goed gebruiken</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="409"/>
-        <source>Describe what went wrong and WhatPulse will send it to the developers, together with the diagnostics you select below. Everything you send is only visible to WhatPulse support.</source>
-        <translation>Beschrijf wat er misging. WhatPulse stuurt dit samen met de diagnostische gegevens die u hieronder selecteert naar de ontwikkelaars. Alles wat u verstuurt, is alleen zichtbaar voor de ondersteuning van WhatPulse.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="412"/>
-        <source>&amp;Where did it happen?</source>
-        <translation>&amp;Waar gebeurde het?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="414"/>
-        <source>Where in WhatPulse did the problem happen?</source>
-        <translation>Waar in WhatPulse deed het probleem zich voor?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="415"/>
-        <source>&amp;What happened?</source>
-        <translation>&amp;Wat is er gebeurd?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="417"/>
-        <source>What were you doing, what did you expect to happen, and what happened instead?</source>
-        <translation>Wat was u aan het doen, wat verwachtte u dat er zou gebeuren en wat gebeurde er in plaats daarvan?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="419"/>
-        <source>Description of the problem</source>
-        <translation>Beschrijving van het probleem</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="420"/>
-        <source>Send report</source>
-        <translation>Melding verzenden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="426"/>
-        <source>Missing something? Tell the developers what you would like WhatPulse to do. Requests go straight to the people building the app.</source>
-        <translation>Ontbreekt er iets? Vertel de ontwikkelaars wat u wilt dat WhatPulse doet. Verzoeken gaan rechtstreeks naar de makers van de app.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="429"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="447"/>
-        <source>&amp;Which part of WhatPulse?</source>
-        <translation>&amp;Welk onderdeel van WhatPulse?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="431"/>
-        <source>Which part of WhatPulse is the feature about?</source>
-        <translation>Op welk onderdeel van WhatPulse heeft de functie betrekking?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="432"/>
-        <source>&amp;What would you like to see?</source>
-        <translation>&amp;Wat zou u graag willen zien?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="434"/>
-        <source>What would you like WhatPulse to do, and how would it help you?</source>
-        <translation>Wat zou u willen dat WhatPulse doet, en hoe zou dat u helpen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="437"/>
-        <source>Description of the feature request</source>
-        <translation>Beschrijving van het functieverzoek</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="438"/>
-        <source>Send request</source>
-        <translation>Verzoek verzenden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="441"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="442"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="453"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="140"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="177"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="258"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="841"/>
         <source>Send feedback</source>
         <translation>Feedback verzenden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="444"/>
-        <source>Anything else on your mind - a compliment, a question, or a thought about where WhatPulse should go? Send it to the developers here.</source>
-        <translation>Heeft u nog iets op uw hart — een compliment, een vraag of een idee over de richting die WhatPulse op zou moeten gaan? Stuur het hier naar de ontwikkelaars.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="449"/>
-        <source>Which part of WhatPulse is the feedback about?</source>
-        <translation>Op welk onderdeel van WhatPulse heeft de feedback betrekking?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="450"/>
-        <source>&amp;Your feedback</source>
-        <translation>&amp;Uw feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="451"/>
-        <source>Tell us what you think.</source>
-        <translation>Vertel ons wat u ervan vindt.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="452"/>
-        <source>Your feedback</source>
-        <translation>Uw feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="516"/>
-        <source>Log files (%1) - what WhatPulse recorded while running. Almost every problem needs these.</source>
-        <translation>Logbestanden (%1) - wat WhatPulse tijdens het gebruik heeft geregistreerd. Deze zijn nodig voor bijna elk probleem.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="521"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="518"/>
         <source>Statistics database (%1) - your local statistics. Only needed for problems with wrong or missing numbers.</source>
         <translation>Statistiekendatabase (%1) - uw lokale statistieken. Alleen nodig bij problemen met onjuiste of ontbrekende cijfers.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="527"/>
-        <source>Files are compressed before sending, so the upload is a lot smaller than the sizes above. Sending the database can take a while on a slow connection.</source>
-        <translation>Bestanden worden vóór verzending gecomprimeerd, waardoor de upload een stuk kleiner is dan de hierboven vermelde bestandsgroottes. Het verzenden van de database kan bij een trage verbinding even duren.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="532"/>
-        <source>Files are compressed before sending, so the upload is a lot smaller than the sizes above.</source>
-        <translation>Bestanden worden vóór verzending gecomprimeerd, waardoor de upload een stuk kleiner is dan de hierboven vermelde bestandsgroottes.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="574"/>
-        <source>Please describe the problem in a bit more detail - what you did, and what went wrong.</source>
-        <translation>Beschrijf het probleem iets uitgebreider: wat u deed en wat er misging.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="579"/>
-        <source>Please describe the feature in a bit more detail - what it should do, and how it would help you.</source>
-        <translation>Beschrijf de functie iets uitgebreider: wat deze moet doen en hoe ze u zou helpen.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="583"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="582"/>
         <source>Please write a little more so the developers know what you mean.</source>
         <translation>Schrijf iets meer, zodat de ontwikkelaars begrijpen wat u bedoelt.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="593"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="588"/>
         <source>Please enter an email address so the developers can reply.</source>
         <translation>Voer een e-mailadres in, zodat de ontwikkelaars kunnen reageren.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="602"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="596"/>
         <source>That does not look like a valid email address.</source>
         <translation>Dit lijkt geen geldig e-mailadres te zijn.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="608"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="601"/>
         <source>Please log in to your WhatPulse account first - feedback is filed under your account.</source>
         <translation>Meld u eerst aan bij uw WhatPulse-account. Feedback wordt aan uw account gekoppeld.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="623"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="616"/>
         <source>Almost there</source>
         <translation>Bijna klaar</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="655"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="644"/>
         <source>Compressing diagnostics...</source>
         <translation>Diagnostische gegevens comprimeren...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="686"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="772"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="716"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="734"/>
         <source>Could not send the feedback</source>
         <translation>De feedback kon niet worden verzonden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="687"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="756"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="717"/>
         <source>WhatPulse is not connected to its background service. Please try again in a moment.</source>
         <translation>WhatPulse is niet verbonden met de achtergrondservice. Probeer het over een ogenblik opnieuw.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="693"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="917"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="703"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="848"/>
         <source>Sending...</source>
         <translation>Verzenden...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="716"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="182"/>
+        <source>Found a problem, missing a feature, or have something else on your mind? Your message goes straight to the WhatPulse developers.</source>
+        <translation>Een probleem gevonden, een functie die je mist of iets anders op je hart? Je bericht gaat rechtstreeks naar de ontwikkelaars van WhatPulse.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="188"/>
+        <source>&amp;Your message</source>
+        <translation>&amp;Je bericht</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="196"/>
+        <source>Tell us what you think. Reporting a problem? Describe what you were doing, what you expected, and what happened instead.</source>
+        <translation>Vertel ons wat je ervan vindt. Wil je een probleem melden? Beschrijf wat je aan het doen was, wat je verwachtte en wat er in plaats daarvan gebeurde.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="198"/>
+        <source>Your message</source>
+        <translation>Je bericht</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="203"/>
+        <source>Messages can be up to %1 characters, so the rest was left out.</source>
+        <translation>Berichten mogen maximaal %1 tekens bevatten. De rest is daarom weggelaten.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="226"/>
+        <source>&amp;Email for replies</source>
+        <translation>&amp;E-mailadres voor reacties</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="290"/>
+        <source>Include diagnostics</source>
+        <translation>Diagnostische gegevens toevoegen</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="385"/>
+        <source>Hide diagnostics details</source>
+        <translation>Diagnostische gegevens verbergen</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="385"/>
+        <source>Show diagnostics details</source>
+        <translation>Diagnostische gegevens weergeven</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="513"/>
+        <source>Log files (%1) - what WhatPulse recorded while running. Helps with almost every problem.</source>
+        <translation>Logbestanden (%1) - wat WhatPulse tijdens het gebruik heeft vastgelegd. Helpt bij bijna elk probleem.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="522"/>
+        <source>Diagnostics are only visible to WhatPulse support, and are compressed before sending, so the upload is a lot smaller than the sizes above.</source>
+        <translation>De diagnostische gegevens zijn alleen zichtbaar voor de WhatPulse-ondersteuning en worden vóór het verzenden gecomprimeerd. De upload is daardoor een stuk kleiner dan de hierboven vermelde groottes.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="525"/>
+        <source>Sending the database can take a while on a slow connection.</source>
+        <translation>Het verzenden van de database kan bij een trage verbinding even duren.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="531"/>
+        <source>Log files and database, %1</source>
+        <translation>Logbestanden en database, %1</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="534"/>
+        <source>Log files, %1</source>
+        <translation>Logbestanden, %1</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="537"/>
+        <source>Database, %1</source>
+        <translation>Database, %1</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="539"/>
+        <source>Nothing attached</source>
+        <translation>Niets bijgevoegd</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="678"/>
         <source>Could not prepare the diagnostics</source>
         <translation>De diagnostische gegevens konden niet worden voorbereid</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="727"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="833"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="689"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="781"/>
         <source>The diagnostics are too large</source>
         <translation>De diagnostische gegevens zijn te groot</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="742"/>
-        <source>Sending the report...</source>
-        <translation>Melding verzenden...</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="751"/>
+        <source>Your feedback was sent, but the diagnostics could not be attached. Support will contact you if they need them.</source>
+        <translation>Je feedback is verzonden, maar de diagnostische gegevens konden niet worden bijgevoegd. De ondersteuning neemt contact met je op als ze deze nodig hebben.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="755"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="784"/>
-        <source>Could not send the report</source>
-        <translation>De melding kon niet worden verzonden</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="803"/>
+        <source>Your feedback was sent, but the diagnostics did not make it: %1</source>
+        <translation>Je feedback is verzonden, maar de diagnostische gegevens zijn niet meegestuurd: %1</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="801"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="869"/>
-        <source>Report sent</source>
-        <translation>Melding verzonden</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="814"/>
+        <source>Thanks, your feedback was sent. The developers read everything that comes in and will reply by email if they need anything else.</source>
+        <translation>Bedankt, je feedback is verzonden. De ontwikkelaars lezen alles wat binnenkomt en reageren per e-mail als ze nog iets nodig hebben.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="802"/>
-        <source>Your report was sent, but the diagnostics could not be attached. Support will contact you if they need them.</source>
-        <translation>Uw melding is verzonden, maar de diagnostische gegevens konden niet worden bijgevoegd. De ondersteuning neemt contact met u op als deze gegevens nodig zijn.</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="845"/>
+        <source>Sent</source>
+        <translation>Verzonden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="824"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="771"/>
         <source>Uploaded %1 of %2 files...</source>
         <translation>%1 van %2 bestanden geüpload...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="838"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="786"/>
         <source>Uploading diagnostics...</source>
         <translation>Diagnostische gegevens uploaden...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="855"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="802"/>
         <source>Could not upload the diagnostics</source>
         <translation>De diagnostische gegevens konden niet worden geüpload</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="856"/>
-        <source>Your report was sent, but the diagnostics did not make it: %1</source>
-        <translation>Uw melding is verzonden, maar de diagnostische gegevens konden niet worden meegestuurd: %1</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="870"/>
-        <source>Thanks for reporting this. Support has everything they need and will get back to you by email.</source>
-        <translation>Bedankt voor het melden. De ondersteuning heeft alle benodigde informatie en neemt per e-mail contact met u op.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="874"/>
-        <source>Request sent</source>
-        <translation>Verzoek verzonden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="875"/>
-        <source>Thanks for the suggestion. It went straight to the developers, who read every request.</source>
-        <translation>Bedankt voor de suggestie. Deze is rechtstreeks naar de ontwikkelaars gestuurd, die elk verzoek lezen.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="879"/>
-        <source>Feedback sent</source>
-        <translation>Feedback verzonden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="880"/>
-        <source>Thanks for taking the time. The developers read everything that comes in.</source>
-        <translation>Bedankt dat u hiervoor de tijd heeft genomen. De ontwikkelaars lezen alles wat binnenkomt.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="918"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="249"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -2120,7 +1952,7 @@ Controleer uw permissies op: %2</translation>
     <message>
         <location filename="../interface/windows/HardwareInfoWindow.cpp" line="177"/>
         <source>IPs</source>
-        <translation>IP&apos;s</translation>
+        <translation>IP's</translation>
     </message>
     <message>
         <location filename="../interface/windows/HardwareInfoWindow.cpp" line="178"/>
@@ -2341,8 +2173,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/InputTab/inputapplicationspage.cpp" line="1210"/>
-        <source>Are you sure you want to exclude website &apos;%1&apos; from tracking?</source>
-        <translation>Weet je zeker dat je de website &apos;%1&apos; wilt uitsluiten van tracking?</translation>
+        <source>Are you sure you want to exclude website '%1' from tracking?</source>
+        <translation>Weet je zeker dat je de website '%1' wilt uitsluiten van tracking?</translation>
     </message>
     <message>
         <location filename="../interface/InputTab/inputapplicationspage.cpp" line="1080"/>
@@ -2356,8 +2188,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/InputTab/inputapplicationspage.cpp" line="1134"/>
-        <source>Are you sure you want to exclude application &apos;%1&apos;?</source>
-        <translation>Weet je zeker dat je de applicatie &apos;%1&apos; wilt uitsluiten?</translation>
+        <source>Are you sure you want to exclude application '%1'?</source>
+        <translation>Weet je zeker dat je de applicatie '%1' wilt uitsluiten?</translation>
     </message>
     <message>
         <location filename="../interface/InputTab/inputapplicationspage.cpp" line="1136"/>
@@ -2888,8 +2720,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="206"/>
-        <source>History of keys, words, clicks, scrolls, and distance between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Geschiedenis van toetsaanslagen, woorden, klikken, scrolls en afstand tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>History of keys, words, clicks, scrolls, and distance between '%1' and '%2' </source>
+        <translation>Geschiedenis van toetsaanslagen, woorden, klikken, scrolls en afstand tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="246"/>
@@ -2932,28 +2764,28 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="420"/>
-        <source>Heatmap of keys between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Heatmap van toetsen tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Heatmap of keys between '%1' and '%2' </source>
+        <translation>Heatmap van toetsen tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="486"/>
-        <source>Heatmap of clicks between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Heatmap van klikken tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Heatmap of clicks between '%1' and '%2' </source>
+        <translation>Heatmap van klikken tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="558"/>
-        <source>Application input between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Invoer van applicatie tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Application input between '%1' and '%2' </source>
+        <translation>Invoer van applicatie tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="643"/>
-        <source>Key combinations between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Toetscombinaties tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Key combinations between '%1' and '%2' </source>
+        <translation>Toetscombinaties tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="712"/>
-        <source>Key combinations per application between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Toetscombinaties per toepassing tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Key combinations per application between '%1' and '%2' </source>
+        <translation>Toetscombinaties per toepassing tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/inputpage.cpp" line="808"/>
@@ -3106,8 +2938,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/InputTab.cpp" line="528"/>
-        <source>No input devices found, are your &lt;a href=&quot;https://whatpulse.org/in/linux-install&quot; style=&quot;color: %1&quot;&gt;permissions&lt;/a&gt; set up correctly?</source>
-        <translation>Geen invoerapparaten gevonden, zijn uw &lt;a href=&quot;https://whatpulse.org/in/linux-install&quot; style=&quot;color: %1&quot;&gt;rechten&lt;/a&gt; goed ingesteld?</translation>
+        <source>No input devices found, are your &lt;a href="https://whatpulse.org/in/linux-install" style="color: %1"&gt;permissions&lt;/a&gt; set up correctly?</source>
+        <translation>Geen invoerapparaten gevonden, zijn uw &lt;a href="https://whatpulse.org/in/linux-install" style="color: %1"&gt;rechten&lt;/a&gt; goed ingesteld?</translation>
     </message>
 </context>
 <context>
@@ -3354,7 +3186,7 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/MainWindow.cpp" line="443"/>
-        <source>There&apos;s a new version available!</source>
+        <source>There's a new version available!</source>
         <translation>Er is een nieuwe versie beschikbaar!</translation>
     </message>
     <message>
@@ -3742,8 +3574,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/networkpage.cpp" line="209"/>
-        <source>Network interface traffic between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Netwerk interface verkeer tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Network interface traffic between '%1' and '%2' </source>
+        <translation>Netwerk interface verkeer tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/networkpage.cpp" line="240"/>
@@ -3776,18 +3608,18 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/networkpage.cpp" line="306"/>
-        <source>Network per applications between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Netwerk per applicatie tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Network per applications between '%1' and '%2' </source>
+        <translation>Netwerk per applicatie tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/networkpage.cpp" line="367"/>
-        <source>Country network traffic between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Land netwerkverkeer tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Country network traffic between '%1' and '%2' </source>
+        <translation>Land netwerkverkeer tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/networkpage.cpp" line="435"/>
-        <source>Network per type between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Netwerk per type tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Network per type between '%1' and '%2' </source>
+        <translation>Netwerk per type tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/networkpage.cpp" line="527"/>
@@ -3824,8 +3656,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkOverview.cpp" line="376"/>
-        <source>Your GeoIP database is empty, per country stats won&apos;t work. Click &lt;a href=&quot;#&quot; style=&quot;color: %1&quot;&gt;here&lt;/a&gt; to refresh the database.</source>
-        <translation>Je GeoIP-database is leeg, statistieken per land werken niet. Klik &lt;a href=&quot;#&quot; style=&quot;color: %1&quot;&gt;hier&lt;/a&gt; om de database te verversen.</translation>
+        <source>Your GeoIP database is empty, per country stats won't work. Click &lt;a href="#" style="color: %1"&gt;here&lt;/a&gt; to refresh the database.</source>
+        <translation>Je GeoIP-database is leeg, statistieken per land werken niet. Klik &lt;a href="#" style="color: %1"&gt;hier&lt;/a&gt; om de database te verversen.</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkOverview.cpp" line="431"/>
@@ -3922,8 +3754,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkOverview.cpp" line="739"/>
-        <source>External PCap service not connected. Set up &lt;a href=&quot;https://whatpulse.org/go/linux-network-setup&quot; style=&quot;color: %1&quot;&gt;the external PCap service&lt;/a&gt; for network stats.</source>
-        <translation>Externe PCap-service niet verbonden. Stel &lt;a href=&quot;https://whatpulse.org/go/linux-network-setup&quot; style=&quot;color: %1&quot;&gt;de externe PCap-service&lt;/a&gt; in voor netwerkstatistieken.</translation>
+        <source>External PCap service not connected. Set up &lt;a href="https://whatpulse.org/go/linux-network-setup" style="color: %1"&gt;the external PCap service&lt;/a&gt; for network stats.</source>
+        <translation>Externe PCap-service niet verbonden. Stel &lt;a href="https://whatpulse.org/go/linux-network-setup" style="color: %1"&gt;de externe PCap-service&lt;/a&gt; in voor netwerkstatistieken.</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkOverview.cpp" line="486"/>
@@ -3967,8 +3799,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkOverview.cpp" line="717"/>
-        <source>Npcap not found, which is needed for network statistics.&lt;br&gt;Download at &lt;a href=&quot;https://nmap.org/npcap/&quot; style=&quot;color: %1&quot;&gt;nmap.org&lt;/a&gt;</source>
-        <translation>Npcap niet gevonden, wat nodig is voor netwerkstatistieken.&lt;br&gt;Downloaden op &lt;a href=&quot;https://nmap.org/npcap/&quot; style=&quot;color: %1&quot;&gt;nmap.org&lt;/a&gt;</translation>
+        <source>Npcap not found, which is needed for network statistics.&lt;br&gt;Download at &lt;a href="https://nmap.org/npcap/" style="color: %1"&gt;nmap.org&lt;/a&gt;</source>
+        <translation>Npcap niet gevonden, wat nodig is voor netwerkstatistieken.&lt;br&gt;Downloaden op &lt;a href="https://nmap.org/npcap/" style="color: %1"&gt;nmap.org&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkOverview.cpp" line="724"/>
@@ -4094,7 +3926,7 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkApplications.cpp" line="91"/>
-        <source>Per-application network stats isn&apos;t currently supported on Linux, sorry.</source>
+        <source>Per-application network stats isn't currently supported on Linux, sorry.</source>
         <translation>Netwerkstatistieken per applicatie worden momenteel niet ondersteund op Linux, sorry.</translation>
     </message>
     <message>
@@ -4109,8 +3941,8 @@ Controleer uw permissies op: %2</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkApplications.cpp" line="485"/>
-        <source>Are you sure you want to exclude application &apos;%1&apos;?</source>
-        <translation>Weet u zeker dat u de applicatie &apos;%1&apos; wilt uitsluiten?</translation>
+        <source>Are you sure you want to exclude application '%1'?</source>
+        <translation>Weet u zeker dat u de applicatie '%1' wilt uitsluiten?</translation>
     </message>
     <message>
         <location filename="../interface/NetworkTab/NetworkApplications.cpp" line="487"/>
@@ -4771,8 +4603,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/OverviewTab.cpp" line="647"/>
-        <source>The option &apos;Work Offline&apos; is enabled, so you cannot pulse. Disable that option to resume pulsing.</source>
-        <translation>De optie &apos;Offline werken&apos; is ingeschakeld, dus u kunt niet pulsen. Schakel die optie uit om het pulsen te hervatten.</translation>
+        <source>The option 'Work Offline' is enabled, so you cannot pulse. Disable that option to resume pulsing.</source>
+        <translation>De optie 'Offline werken' is ingeschakeld, dus u kunt niet pulsen. Schakel die optie uit om het pulsen te hervatten.</translation>
     </message>
     <message>
         <location filename="../interface/OverviewTab.cpp" line="658"/>
@@ -4781,8 +4613,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/OverviewTab.cpp" line="659"/>
-        <source>The setting &quot;Work Offline&quot; is enabled. This prevents the client from going online, which includes pulsing. Disable that setting and you can pulse again.</source>
-        <translation>De instelling &quot;Offline werken&quot; is ingeschakeld. Dit voorkomt dat de client online gaat, wat pulsen inhoudt. Zet die instelling uit en je kunt weer pulsen.</translation>
+        <source>The setting "Work Offline" is enabled. This prevents the client from going online, which includes pulsing. Disable that setting and you can pulse again.</source>
+        <translation>De instelling "Offline werken" is ingeschakeld. Dit voorkomt dat de client online gaat, wat pulsen inhoudt. Zet die instelling uit en je kunt weer pulsen.</translation>
     </message>
     <message>
         <location filename="../interface/OverviewTab.cpp" line="669"/>
@@ -4816,82 +4648,82 @@ Uploaden: onbekend</translation>
 <context>
     <name>PermissionsManager</name>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="26"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="90"/>
         <source>Device Control and Data Access</source>
         <translation>Apparaatbediening en gegevenstoegang</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="28"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="92"/>
         <source>Accessibility</source>
         <translation>Toegankelijkheid</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="97"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="161"/>
         <location filename="../interface/mac/permissionsmanager.cpp" line="318"/>
         <source>Restart WhatPulse</source>
         <translation>Herstart WhatPulse</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="100"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="164"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="106"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="170"/>
         <location filename="../interface/mac/permissionsmanager.cpp" line="300"/>
         <location filename="../interface/mac/permissionsmanager.cpp" line="321"/>
         <source>Quit WhatPulse</source>
         <translation>Stop WhatPulse</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="160"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="224"/>
         <source>&lt;h1&gt;Setup Permissions&lt;/h1&gt;</source>
         <translation>&lt;h1&gt;Instellen van Permissies&lt;/h1&gt;</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="164"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="228"/>
         <source>WhatPulse needs some macOS permissions to count your stats. &lt;br /&gt;Follow the steps below to make sure WhatPulse will work correctly.</source>
         <translation>WhatPulse heeft enkele macOS permissies nodig om je statistieken te tellen. &lt;br /&gt;Volg de onderstaande stappen om ervoor te zorgen dat WhatPulse correct zal werken.</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="193"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="247"/>
         <source>WhatPulse needs the %1 permission to discover applications.</source>
         <translation>WhatPulse heeft de machtiging %1 nodig om toepassingen te detecteren.</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="206"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="240"/>
         <source>%1 permission granted</source>
         <translation>Machtiging %1 verleend</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="211"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="242"/>
         <source>Open %1</source>
         <translation>%1 openen</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="238"/>
-        <source>&lt;h2&gt;Input Monitoring&lt;/h2&gt;</source>
-        <translation>&lt;h2&gt;Input Monitoring&lt;/h2&gt;</translation>
-    </message>
-    <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="243"/>
-        <source>WhatPulse needs permissions to count your keys and clicks.  Don&apos;t quit WhatPulse when asked.</source>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="260"/>
+        <source>WhatPulse needs permissions to count your keys and clicks.  Don't quit WhatPulse when asked.</source>
         <translation>WhatPulse heeft permissies nodig om je toetsen en klikken te tellen.  Sluit WhatPulse niet wanneer daarom wordt gevraagd.</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="255"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="253"/>
         <source>Input Monitoring permission granted</source>
         <translation>Machtiging voor invoermonitoring verleend</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="260"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="255"/>
         <source>Open Input Monitoring</source>
         <translation>Open Input Monitoring</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="283"/>
-        <source>&lt;center&gt;Here&apos;s how it should look: &lt;br /&gt;&lt;br /&gt;&lt;img src=&quot;:/mac/preferences_example.png&quot; /&gt;&lt;br /&gt;&lt;br /&gt;If the checkbox is already checked, try removing WhatPulse from the list (use the &apos;-&apos;) and adding it again. This can be needed after macOS upgrades.&lt;/center&gt;</source>
-        <translation>&lt;center&gt;Zo zou het eruit moeten zien: &lt;br /&gt;&lt;br /&gt;&lt;img src=&quot;:/mac/preferences_example.png&quot; /&gt;&lt;br /&gt;&lt;br /&gt;Als het selectievakje al is aangevinkt, probeer dan WhatPulse uit de lijst te verwijderen (gebruik de &apos;-&apos;) en opnieuw toe te voegen. Dit kan nodig zijn na macOS upgrades.&lt;/center&gt;</translation>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="259"/>
+        <source>Input Monitoring</source>
+        <translation>Invoerbewaking</translation>
+    </message>
+    <message>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="280"/>
+        <source>&lt;center&gt;Here's how it should look: &lt;br /&gt;&lt;br /&gt;&lt;img src=":/mac/preferences_example.png" /&gt;&lt;br /&gt;&lt;br /&gt;If the checkbox is already checked, try removing WhatPulse from the list (use the '-') and adding it again. This can be needed after macOS upgrades.&lt;/center&gt;</source>
+        <translation>&lt;center&gt;Zo zou het eruit moeten zien: &lt;br /&gt;&lt;br /&gt;&lt;img src=":/mac/preferences_example.png" /&gt;&lt;br /&gt;&lt;br /&gt;Als het selectievakje al is aangevinkt, probeer dan WhatPulse uit de lijst te verwijderen (gebruik de '-') en opnieuw toe te voegen. Dit kan nodig zijn na macOS upgrades.&lt;/center&gt;</translation>
     </message>
     <message>
         <location filename="../interface/mac/permissionsmanager.cpp" line="289"/>
@@ -4948,7 +4780,7 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/premiumexpiredpopup.cpp" line="72"/>
-        <source>Don&apos;t remind me</source>
+        <source>Don't remind me</source>
         <translation>Niet meer herinneren</translation>
     </message>
 </context>
@@ -5080,8 +4912,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/PulsarAvatarPack.cpp" line="189"/>
-        <source>The pack does not contain an &apos;idle&apos; image. At least an idle image is required.</source>
-        <translation>Het pakket bevat geen &apos;idle&apos; afbeelding. Ten minste een idle afbeelding is vereist.</translation>
+        <source>The pack does not contain an 'idle' image. At least an idle image is required.</source>
+        <translation>Het pakket bevat geen 'idle' afbeelding. Ten minste een idle afbeelding is vereist.</translation>
     </message>
     <message>
         <location filename="../interface/PulsarAvatarPack.cpp" line="197"/>
@@ -5108,8 +4940,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../system/mac/macnativehelpers.mm" line="471"/>
-        <source>Mac OS Version not supported; Please tick &quot;Enable access for assistive devices&quot; in the Universal Access pane in System Preferences and restart the client. Keycounting will not work otherwise. An upgraded client requires a re-enable.</source>
-        <translation>Mac OS-versie niet ondersteund; Vink &quot;Toegang inschakelen voor hulpapparaten&quot; aan in het deelvenster Universele toegang in Systeemvoorkeuren en start de client opnieuw op. Anders werkt keycounting niet. Een geüpgrade client moet opnieuw worden ingeschakeld.</translation>
+        <source>Mac OS Version not supported; Please tick "Enable access for assistive devices" in the Universal Access pane in System Preferences and restart the client. Keycounting will not work otherwise. An upgraded client requires a re-enable.</source>
+        <translation>Mac OS-versie niet ondersteund; Vink "Toegang inschakelen voor hulpapparaten" aan in het deelvenster Universele toegang in Systeemvoorkeuren en start de client opnieuw op. Anders werkt keycounting niet. Een geüpgrade client moet opnieuw worden ingeschakeld.</translation>
     </message>
     <message>
         <location filename="../types/GamepadButton.h" line="31"/>
@@ -5483,8 +5315,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsactivestats.cpp" line="126"/>
-        <source>Measure time and effort spent on websites via our browser extension. Install the extension for your browser from the &lt;a href=&quot;%1&quot; style=&quot;color: %2&quot;&gt;downloads page&lt;/a&gt;.</source>
-        <translation>Meet de tijd en moeite besteed op websites via onze browserextensie. Installeer de extensie voor je browser vanaf de &lt;a href=&quot;%1&quot; style=&quot;color: %2&quot;&gt;downloadpagina&lt;/a&gt;.</translation>
+        <source>Measure time and effort spent on websites via our browser extension. Install the extension for your browser from the &lt;a href="%1" style="color: %2"&gt;downloads page&lt;/a&gt;.</source>
+        <translation>Meet de tijd en moeite besteed op websites via onze browserextensie. Installeer de extensie voor je browser vanaf de &lt;a href="%1" style="color: %2"&gt;downloadpagina&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsactivestats.cpp" line="140"/>
@@ -5513,8 +5345,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsactivestats.cpp" line="206"/>
-        <source>Allow the &lt;a href=&quot;https://github.com/whatpulse/linux-external-pcap-service&quot; style=&quot;color: %1&quot;&gt;external pcap service&lt;/a&gt; to send network traffic. This is required for network statistics on Linux when running as AppImage or without root privileges.</source>
-        <translation>Sta de &lt;a href=&quot;https://github.com/whatpulse/linux-external-pcap-service&quot; style=&quot;color: %1&quot;&gt;externe pcap-dienst&lt;/a&gt; toe om netwerkverkeer te verzenden. Dit is vereist voor netwerkstatistieken op Linux wanneer je het als AppImage uitvoert of zonder rootrechten.</translation>
+        <source>Allow the &lt;a href="https://github.com/whatpulse/linux-external-pcap-service" style="color: %1"&gt;external pcap service&lt;/a&gt; to send network traffic. This is required for network statistics on Linux when running as AppImage or without root privileges.</source>
+        <translation>Sta de &lt;a href="https://github.com/whatpulse/linux-external-pcap-service" style="color: %1"&gt;externe pcap-dienst&lt;/a&gt; toe om netwerkverkeer te verzenden. Dit is vereist voor netwerkstatistieken op Linux wanneer je het als AppImage uitvoert of zonder rootrechten.</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsactivestats.h" line="16"/>
@@ -5767,17 +5599,17 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsautopulse.cpp" line="447"/>
-        <source>you&apos;ve downloaded </source>
+        <source>you've downloaded </source>
         <translation>je hebt gedownload </translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsautopulse.cpp" line="460"/>
-        <source>you&apos;ve uploaded </source>
+        <source>you've uploaded </source>
         <translation>je hebt geüpload </translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsautopulse.cpp" line="473"/>
-        <source>you&apos;ve collected </source>
+        <source>you've collected </source>
         <translation>je hebt verzameld </translation>
     </message>
     <message>
@@ -5815,8 +5647,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsclientapi.cpp" line="74"/>
-        <source>The Client API is a way to extract real-time information from the WhatPulse client. You can use this to feed your data into another application. Find out more in our &lt;a href=&quot;https://whatpulse.org/in/client_api&quot; style=&quot;color: %1&quot;&gt;Developer Center&lt;/a&gt;</source>
-        <translation>De Client API is een manier om real-time informatie uit de WhatPulse client te halen. U kunt deze gebruiken om uw gegevens in een andere toepassing te laden. Lees meer in ons &lt;a href=&quot;https://whatpulse.org/in/client_api&quot; style=&quot;color: %1&quot;&gt;Ontwikkelaarscentrum&lt;/a&gt;</translation>
+        <source>The Client API is a way to extract real-time information from the WhatPulse client. You can use this to feed your data into another application. Find out more in our &lt;a href="https://whatpulse.org/in/client_api" style="color: %1"&gt;Developer Center&lt;/a&gt;</source>
+        <translation>De Client API is een manier om real-time informatie uit de WhatPulse client te halen. U kunt deze gebruiken om uw gegevens in een andere toepassing te laden. Lees meer in ons &lt;a href="https://whatpulse.org/in/client_api" style="color: %1"&gt;Ontwikkelaarscentrum&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsclientapi.cpp" line="97"/>
@@ -5890,8 +5722,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="92"/>
-        <source>Excluded applications. Each tag is one active exclusion. Click a tag to remove it, or + to add one. &apos;All stats&apos; drops the app from every stat entirely; &apos;Window titles&apos; keeps uptime but redacts titles.</source>
-        <translation>Uitgesloten toepassingen. Elke tag is een actieve uitsluiting. Klik op een tag om deze te verwijderen, of + om er een toe te voegen. &apos;Alle statistieken&apos; verwijdert de app volledig uit elke statistiek; &apos;Venster titels&apos; behoudt uptime maar anonimiseert titels.</translation>
+        <source>Excluded applications. Each tag is one active exclusion. Click a tag to remove it, or + to add one. 'All stats' drops the app from every stat entirely; 'Window titles' keeps uptime but redacts titles.</source>
+        <translation>Uitgesloten toepassingen. Elke tag is een actieve uitsluiting. Klik op een tag om deze te verwijderen, of + om er een toe te voegen. 'Alle statistieken' verwijdert de app volledig uit elke statistiek; 'Venster titels' behoudt uptime maar anonimiseert titels.</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="102"/>
@@ -5930,8 +5762,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="196"/>
-        <source>Excluded network interfaces. WhatPulse skips upload and download traffic on these - useful for VPNs, virtual adapters, or NICs you don&apos;t want counted.</source>
-        <translation>Uitgesloten netwerkinterfaces. WhatPulse slaat upload- en downloadverkeer op deze over - handig voor VPN&apos;s, virtuele adapters of NIC&apos;s die je niet wilt laten tellen.</translation>
+        <source>Excluded network interfaces. WhatPulse skips upload and download traffic on these - useful for VPNs, virtual adapters, or NICs you don't want counted.</source>
+        <translation>Uitgesloten netwerkinterfaces. WhatPulse slaat upload- en downloadverkeer op deze over - handig voor VPN's, virtuele adapters of NIC's die je niet wilt laten tellen.</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="205"/>
@@ -5962,8 +5794,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="387"/>
-        <source>Overridden by &apos;All stats&apos; - remove that tag to make this active.</source>
-        <translation>Overschreven door &apos;Alle statistieken&apos; - verwijder die tag om dit actief te maken.</translation>
+        <source>Overridden by 'All stats' - remove that tag to make this active.</source>
+        <translation>Overschreven door 'Alle statistieken' - verwijder die tag om dit actief te maken.</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="430"/>
@@ -5982,8 +5814,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="626"/>
-        <source>Examples: facebook.com (exact match), *.facebook.com (includes subdomains), dev.* (any domain with subdomain &apos;dev&apos;)</source>
-        <translation>Voorbeelden: facebook.com (exacte overeenkomst), *.facebook.com (inclusief subdomeinen), dev.* (elk domein met subdomein &apos;dev&apos;)</translation>
+        <source>Examples: facebook.com (exact match), *.facebook.com (includes subdomains), dev.* (any domain with subdomain 'dev')</source>
+        <translation>Voorbeelden: facebook.com (exacte overeenkomst), *.facebook.com (inclusief subdomeinen), dev.* (elk domein met subdomein 'dev')</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="643"/>
@@ -6038,8 +5870,8 @@ Uploaden: onbekend</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="795"/>
-        <source>Examples: &lt;code&gt;[\w.+-]+@[\w-]+\.[\w.-]+&lt;/code&gt; (emails), &lt;code&gt;confidential&lt;/code&gt; (contains &apos;confidential&apos;).</source>
-        <translation>Voorbeelden: &lt;code&gt;[\w.+-]+@[\w-]+\.[\w.-]+&lt;/code&gt; (e-mails), &lt;code&gt;confidential&lt;/code&gt; (bevat &apos;confidential&apos;).</translation>
+        <source>Examples: &lt;code&gt;[\w.+-]+@[\w-]+\.[\w.-]+&lt;/code&gt; (emails), &lt;code&gt;confidential&lt;/code&gt; (contains 'confidential').</source>
+        <translation>Voorbeelden: &lt;code&gt;[\w.+-]+@[\w-]+\.[\w.-]+&lt;/code&gt; (e-mails), &lt;code&gt;confidential&lt;/code&gt; (bevat 'confidential').</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsexclusions.cpp" line="807"/>
@@ -6507,7 +6339,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsmilestones.cpp" line="268"/>
-        <source>Time for coffee, you&apos;ve made X keys!</source>
+        <source>Time for coffee, you've made X keys!</source>
         <translation>Tijd voor koffie, je hebt X toetsen gemaakt!</translation>
     </message>
     <message>
@@ -6616,7 +6448,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <message>
         <location filename="../interface/settings/settingsprofiles.cpp" line="167"/>
         <location filename="../interface/settings/settingsprofiles.cpp" line="320"/>
-        <source>There&apos;s already a profile named %1, you cannot have profiles with the same name.</source>
+        <source>There's already a profile named %1, you cannot have profiles with the same name.</source>
         <translation>Er bestaat al een profiel met de naam %1, u kunt geen profielen met dezelfde naam hebben.</translation>
     </message>
     <message>
@@ -6641,7 +6473,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/settings/settingsprofiles.cpp" line="292"/>
-        <source>You can&apos;t edit or delete the general profile.</source>
+        <source>You can't edit or delete the general profile.</source>
         <translation>U kunt het algemene profiel niet bewerken of verwijderen.</translation>
     </message>
     <message>
@@ -7030,6 +6862,11 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
         <source>%1 website domains have been marked for metadata re-upload. They will be uploaded shortly.</source>
         <translation>%1 website domeinen zijn gemarkeerd voor opnieuw uploaden van metadata. Ze worden binnenkort geüpload.</translation>
     </message>
+    <message>
+        <location filename="../interface/settings/settingstabcontainer.cpp" line="841"/>
+        <source>Settings</source>
+        <translation>Instellingen</translation>
+    </message>
 </context>
 <context>
     <name>SideMenuWithScrollableView</name>
@@ -7239,7 +7076,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/widgets/statusbarwidget.cpp" line="539"/>
-        <source>WhatPulse %1 is available. Click to see what&apos;s new and install the update.</source>
+        <source>WhatPulse %1 is available. Click to see what's new and install the update.</source>
         <translation>WhatPulse %1 is beschikbaar. Klik om te zien wat er nieuw is en de update te installeren.</translation>
     </message>
 </context>
@@ -7281,8 +7118,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../support/SupportUploadClient.cpp" line="60"/>
-        <source>&quot;%1&quot; is %2, which is larger than the %3 the website accepts. Please send the report without this attachment and contact support for another way to share it.</source>
-        <translation>&quot;%1&quot; is %2, wat groter is dan de %3 die de website accepteert. Verzend het rapport zonder deze bijlage en neem contact op met de supportafdeling voor een andere manier om het te delen.</translation>
+        <source>"%1" is %2, which is larger than the %3 the website accepts. Please send the report without this attachment and contact support for another way to share it.</source>
+        <translation>"%1" is %2, wat groter is dan de %3 die de website accepteert. Verzend het rapport zonder deze bijlage en neem contact op met de supportafdeling voor een andere manier om het te delen.</translation>
     </message>
     <message>
         <location filename="../support/SupportUploadClient.cpp" line="73"/>
@@ -7306,8 +7143,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../support/SupportUploadClient.cpp" line="132"/>
-        <source>Could not read &quot;%1&quot; to upload it.</source>
-        <translation>Kon &quot;%1&quot; niet lezen om het te uploaden.</translation>
+        <source>Could not read "%1" to upload it.</source>
+        <translation>Kon "%1" niet lezen om het te uploaden.</translation>
     </message>
     <message>
         <location filename="../support/SupportUploadClient.cpp" line="165"/>
@@ -7513,7 +7350,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>TimePeriodCustomTimeWindow_IntroPage</name>
     <message>
         <location filename="../interface/widgets/timeperiod.cpp" line="636"/>
-        <source>Select the start and end date of the period you&apos;d like to see statistics from.</source>
+        <source>Select the start and end date of the period you'd like to see statistics from.</source>
         <translation>Selecteer de begin- en einddatum van de periode waarvan u de statistieken wilt zien.</translation>
     </message>
     <message>
@@ -7830,8 +7667,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/UptimeTab/uptimeapplicationspage.cpp" line="334"/>
-        <source>Are you sure you want to exclude application &apos;%1&apos;?</source>
-        <translation>Weet je zeker dat je applicatie &apos;%1&apos; wilt uitsluiten?</translation>
+        <source>Are you sure you want to exclude application '%1'?</source>
+        <translation>Weet je zeker dat je applicatie '%1' wilt uitsluiten?</translation>
     </message>
     <message>
         <location filename="../interface/UptimeTab/uptimeapplicationspage.cpp" line="336"/>
@@ -7846,8 +7683,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/UptimeTab/uptimeapplicationspage.cpp" line="408"/>
-        <source>Are you sure you want to exclude website &apos;%1&apos; from tracking?</source>
-        <translation>Weet je zeker dat je de website &apos;%1&apos; wilt uitsluiten van tracking?</translation>
+        <source>Are you sure you want to exclude website '%1' from tracking?</source>
+        <translation>Weet je zeker dat je de website '%1' wilt uitsluiten van tracking?</translation>
     </message>
     <message>
         <location filename="../interface/UptimeTab/uptimeapplicationspage.cpp" line="385"/>
@@ -8140,8 +7977,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/uptimepage.cpp" line="270"/>
-        <source>Reboot list between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Heropstartlijst tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Reboot list between '%1' and '%2' </source>
+        <translation>Heropstartlijst tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/uptimepage.cpp" line="300"/>
@@ -8150,8 +7987,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/uptimepage.cpp" line="345"/>
-        <source>Active application time between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Actieve applicatie tijd tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Active application time between '%1' and '%2' </source>
+        <translation>Actieve applicatie tijd tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/uptimepage.cpp" line="353"/>
@@ -8704,7 +8541,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
         <location filename="../online/versioncheck.cpp" line="364"/>
         <location filename="../online/versioncheck.cpp" line="532"/>
         <location filename="../online/versioncheck.cpp" line="760"/>
-        <source>You&apos;re running the latest version of WhatPulse.</source>
+        <source>You're running the latest version of WhatPulse.</source>
         <translation>Je gebruikt de nieuwste versie van WhatPulse.</translation>
     </message>
     <message>
@@ -8719,7 +8556,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../online/versioncheck.cpp" line="791"/>
-        <source>Downloading the update. WhatPulse will restart when it&apos;s done.</source>
+        <source>Downloading the update. WhatPulse will restart when it's done.</source>
         <translation>De update wordt gedownload. WhatPulse wordt opnieuw gestart zodra dit is voltooid.</translation>
     </message>
     <message>
@@ -8847,8 +8684,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/websitepage.cpp" line="217"/>
-        <source>Active time per domain between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Actieve tijd per domein tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Active time per domain between '%1' and '%2' </source>
+        <translation>Actieve tijd per domein tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/websitepage.cpp" line="235"/>
@@ -8880,13 +8717,13 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/websitepage.cpp" line="296"/>
-        <source>Input activity per domain between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Invoeractiviteit per domein tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Input activity per domain between '%1' and '%2' </source>
+        <translation>Invoeractiviteit per domein tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/websitepage.cpp" line="410"/>
-        <source>Activity per domain per browser between &apos;%1&apos; and &apos;%2&apos; </source>
-        <translation>Activiteit per domein per browser tussen &apos;%1&apos; en &apos;%2&apos; </translation>
+        <source>Activity per domain per browser between '%1' and '%2' </source>
+        <translation>Activiteit per domein per browser tussen '%1' en '%2' </translation>
     </message>
     <message>
         <location filename="../interface/ExportWindow/websitepage.cpp" line="527"/>
@@ -8961,7 +8798,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>WindowMessageBanner</name>
     <message>
         <location filename="../interface/widgets/WindowMessageBanner.cpp" line="43"/>
-        <source>What&apos;s new?</source>
+        <source>What's new?</source>
         <translation>Wat is er nieuw?</translation>
     </message>
 </context>
@@ -9017,7 +8854,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>WizardRestoreChoicePage</name>
     <message>
         <location filename="../interface/AccountTabWizard/WizardRestoreChoicePage.cpp" line="54"/>
-        <source>We found data from your previous installation. Choose how you&apos;d like to proceed:</source>
+        <source>We found data from your previous installation. Choose how you'd like to proceed:</source>
         <translation>We hebben gegevens van uw vorige installatie gevonden. Kies hoe u verder wilt gaan:</translation>
     </message>
     <message>
@@ -9103,7 +8940,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardRestoreChoicePage.cpp" line="654"/>
-        <source>Sorry, the online backup feature is for Premium members only. There&apos;s more information here: https://whatpulse.org/premium</source>
+        <source>Sorry, the online backup feature is for Premium members only. There's more information here: https://whatpulse.org/premium</source>
         <translation>Sorry, de online backup functie is alleen voor Premium leden. Meer informatie vindt u hier: https://whatpulse.org/premium</translation>
     </message>
     <message>
@@ -9113,7 +8950,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardRestoreChoicePage.cpp" line="660"/>
-        <source>Sorry, the website gave an error preparing for your backup. Please try again later. Here&apos;s the error: %1</source>
+        <source>Sorry, the website gave an error preparing for your backup. Please try again later. Here's the error: %1</source>
         <translation>Sorry, de website gaf een fout bij het voorbereiden van uw back-up. Probeer het later nog eens. Hier is de fout: %1</translation>
     </message>
     <message>
@@ -9164,7 +9001,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>wizardAuthorizationPage</name>
     <message>
         <location filename="../interface/AccountTabWizard/WizardAuthorizationPage.cpp" line="28"/>
-        <source>You have been redirected to the website, please follow the instructions there. After you finish the login procedure, the client will automagically log in and you&apos;re off to the races!</source>
+        <source>You have been redirected to the website, please follow the instructions there. After you finish the login procedure, the client will automagically log in and you're off to the races!</source>
         <translation>U bent doorverwezen naar de website, volg daar de instructies. Nadat u de inlogprocedure heeft voltooid, zal de client automatisch inloggen en kunt u aan de slag!</translation>
     </message>
     <message>
@@ -9175,8 +9012,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardAuthorizationPage.cpp" line="147"/>
-        <source>If your browser did not open, try clicking or copying &lt;a href=&quot;%1&quot; style=&quot;color: %2&quot;&gt;this link&lt;/a&gt;.</source>
-        <translation>Als uw browser niet wordt geopend, probeer dan &lt;a href=&quot;%1&quot; style=&quot;color: %2&quot;&gt;deze link&lt;/a&gt; te klikken of te kopiëren.</translation>
+        <source>If your browser did not open, try clicking or copying &lt;a href="%1" style="color: %2"&gt;this link&lt;/a&gt;.</source>
+        <translation>Als uw browser niet wordt geopend, probeer dan &lt;a href="%1" style="color: %2"&gt;deze link&lt;/a&gt; te klikken of te kopiëren.</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardAuthorizationPage.cpp" line="189"/>
@@ -9188,8 +9025,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>wizardMainPage</name>
     <message>
         <location filename="../interface/AccountTabWizard/WizardMainPage.cpp" line="12"/>
-        <source>Welcome to WhatPulse, &lt;b&gt;the only&lt;/b&gt; statistics program you&apos;ll ever need. WhatPulse answers the question &apos;How much do I use my computer in one day?&apos;&lt;br /&gt;&lt;br /&gt;Let&apos;s get started. If you already have an account, please click &lt;b&gt;Login&lt;/b&gt;. If you are new to WhatPulse, please click &lt;b&gt;Register&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;In both cases you&apos;ll be redirected to our website to complete the login.&lt;br /&gt;</source>
-        <translation>Welkom bij WhatPulse, &lt;b&gt;het enige&lt;/b&gt; statistiekprogramma dat u ooit nodig zult hebben. WhatPulse geeft antwoord op de vraag &quot;Hoeveel gebruik ik mijn computer op een dag?&quot;&lt;br /&gt;&lt;br /&gt;Laten we beginnen. Als u al een account hebt, klik dan op &lt;b&gt;Login&lt;/b&gt;. Bent u nieuw bij WhatPulse, klik dan op &lt;b&gt;Registreren&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;In beide gevallen wordt u doorverwezen naar onze website om het inloggen te voltooien.&lt;br /&gt;</translation>
+        <source>Welcome to WhatPulse, &lt;b&gt;the only&lt;/b&gt; statistics program you'll ever need. WhatPulse answers the question 'How much do I use my computer in one day?'&lt;br /&gt;&lt;br /&gt;Let's get started. If you already have an account, please click &lt;b&gt;Login&lt;/b&gt;. If you are new to WhatPulse, please click &lt;b&gt;Register&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;In both cases you'll be redirected to our website to complete the login.&lt;br /&gt;</source>
+        <translation>Welkom bij WhatPulse, &lt;b&gt;het enige&lt;/b&gt; statistiekprogramma dat u ooit nodig zult hebben. WhatPulse geeft antwoord op de vraag "Hoeveel gebruik ik mijn computer op een dag?"&lt;br /&gt;&lt;br /&gt;Laten we beginnen. Als u al een account hebt, klik dan op &lt;b&gt;Login&lt;/b&gt;. Bent u nieuw bij WhatPulse, klik dan op &lt;b&gt;Registreren&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;In beide gevallen wordt u doorverwezen naar onze website om het inloggen te voltooien.&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardMainPage.cpp" line="26"/>
@@ -9216,8 +9053,8 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>wizardMainPagePro</name>
     <message>
         <location filename="../interface/AccountTabWizardPro.cpp" line="124"/>
-        <source>Welcome to WhatPulse, &lt;b&gt;the only&lt;/b&gt; statistics program you&apos;ll ever need. WhatPulse answers the question &apos;How much do I use my computer in one day?&apos;&lt;br /&gt;&lt;br /&gt;Let&apos;s get started by entering your &lt;strong&gt;organization name or ID&lt;/strong&gt;, as provided by your WhatPulse Professional administrator.</source>
-        <translation>Welkom bij WhatPulse, &lt;b&gt;het enige&lt;/b&gt; statistiekprogramma dat u ooit nodig zult hebben. WhatPulse beantwoordt de vraag &apos;Hoeveel gebruik ik mijn computer op een dag?&apos;&lt;br /&gt;&lt;br /&gt;Laat ons beginnen met het invoeren van uw &lt;strong&gt;organisatie naam of ID&lt;/strong&gt;, zoals verstrekt door uw WhatPulse Professional beheerder.</translation>
+        <source>Welcome to WhatPulse, &lt;b&gt;the only&lt;/b&gt; statistics program you'll ever need. WhatPulse answers the question 'How much do I use my computer in one day?'&lt;br /&gt;&lt;br /&gt;Let's get started by entering your &lt;strong&gt;organization name or ID&lt;/strong&gt;, as provided by your WhatPulse Professional administrator.</source>
+        <translation>Welkom bij WhatPulse, &lt;b&gt;het enige&lt;/b&gt; statistiekprogramma dat u ooit nodig zult hebben. WhatPulse beantwoordt de vraag 'Hoeveel gebruik ik mijn computer op een dag?'&lt;br /&gt;&lt;br /&gt;Laat ons beginnen met het invoeren van uw &lt;strong&gt;organisatie naam of ID&lt;/strong&gt;, zoals verstrekt door uw WhatPulse Professional beheerder.</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizardPro.cpp" line="150"/>
@@ -9234,7 +9071,7 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     <name>wizardSettingsPage</name>
     <message>
         <location filename="../interface/AccountTabWizard/WizardSettingsPage.cpp" line="23"/>
-        <source>Choose what you&apos;d like WhatPulse to track. You can change this anytime in settings.</source>
+        <source>Choose what you'd like WhatPulse to track. You can change this anytime in settings.</source>
         <translation>Kies wat je door WhatPulse wilt laten bijhouden. Je kunt dit op elk moment in de instellingen wijzigen.</translation>
     </message>
     <message>
@@ -9259,13 +9096,13 @@ Dit zal alle aangepaste lay-outs resetten!</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardSettingsPage.cpp" line="144"/>
-        <source>WhatPulse lets you control what&apos;s public and what&apos;s private in your &lt;a href=&quot;https://whatpulse.org/go/client-privacy-settings&quot; style=&quot;color: %1&quot;&gt;privacy settings&lt;/a&gt;.</source>
-        <translation>WhatPulse laat je bepalen wat openbaar en wat privé is in je &lt;a href=&quot;https://whatpulse.org/go/client-privacy-settings&quot; style=&quot;color: %1&quot;&gt;privacy-instellingen&lt;/a&gt;.</translation>
+        <source>WhatPulse lets you control what's public and what's private in your &lt;a href="https://whatpulse.org/go/client-privacy-settings" style="color: %1"&gt;privacy settings&lt;/a&gt;.</source>
+        <translation>WhatPulse laat je bepalen wat openbaar en wat privé is in je &lt;a href="https://whatpulse.org/go/client-privacy-settings" style="color: %1"&gt;privacy-instellingen&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../interface/AccountTabWizard/WizardSettingsPage.cpp" line="157"/>
-        <source>Want website tracking? Install the &lt;a href=&quot;https://whatpulse.org/go/client-download-browser-extensions&quot; style=&quot;color: %1&quot;&gt;browser extension&lt;/a&gt;.</source>
-        <translation>Wil je website-tracking? Installeer de &lt;a href=&quot;https://whatpulse.org/go/client-download-browser-extensions&quot; style=&quot;color: %1&quot;&gt;browserextensie&lt;/a&gt;.</translation>
+        <source>Want website tracking? Install the &lt;a href="https://whatpulse.org/go/client-download-browser-extensions" style="color: %1"&gt;browser extension&lt;/a&gt;.</source>
+        <translation>Wil je website-tracking? Installeer de &lt;a href="https://whatpulse.org/go/client-download-browser-extensions" style="color: %1"&gt;browserextensie&lt;/a&gt;.</translation>
     </message>
 </context>
 </TS>

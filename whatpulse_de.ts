@@ -416,22 +416,22 @@ Bitte überprüfen Sie, ob beide Programme dieselbe Version haben.</translation>
         <translation>Laufzeit</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2400"/>
+        <location filename="../application.cpp" line="2395"/>
         <source>The collector did not confirm the data move. It may still be running in the background. The previous mode has been kept; please try again in a moment.</source>
         <translation>Der Collector hat das Verschieben der Daten nicht bestätigt. Möglicherweise läuft er noch im Hintergrund. Der vorherige Modus wurde beibehalten; bitte versuchen Sie es gleich noch einmal.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2406"/>
+        <location filename="../application.cpp" line="2401"/>
         <source>Moving the data files failed. Check write permissions on the destination. The previous mode has been kept.</source>
         <translation>Das Verschieben der Datendateien ist fehlgeschlagen. Überprüfen Sie die Schreibberechtigungen am Zielort. Der vorherige Modus wurde beibehalten.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3475"/>
+        <location filename="../application.cpp" line="3470"/>
         <source>Try again</source>
         <translation>Erneut versuchen</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3475"/>
+        <location filename="../application.cpp" line="3470"/>
         <source>Quit</source>
         <translation>Beenden</translation>
     </message>
@@ -471,47 +471,47 @@ Bitte überprüfen Sie, ob beide Programme dieselbe Version haben.</translation>
         <translation>Nicht angemeldet!</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="1939"/>
+        <location filename="../application.cpp" line="1934"/>
         <source>Send feedback</source>
         <translation>Feedback senden</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2087"/>
+        <location filename="../application.cpp" line="2082"/>
         <source>Pulsing Disabled!</source>
         <translation>Pulsieren deaktiviert!</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2088"/>
+        <location filename="../application.cpp" line="2083"/>
         <source>The setting "Work Offline" is enabled. This prevents the client from going online, which includes pulsing. Disable that setting and you can pulse again.</source>
         <translation>Die Einstellung "Offline arbeiten" ist aktiviert. Dadurch wird verhindert, dass der Client online geht, was das Pulsen einschließt. Deaktivieren Sie diese Einstellung und Sie können wieder pulsen.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2350"/>
+        <location filename="../application.cpp" line="2345"/>
         <source>You have enabled Portable Mode. This should only be used when placing WhatPulse on a portable media, like an USB drive.
 Do you want to continue?</source>
         <translation>Sie haben den portablen Modus aktiviert. Dieser Modus sollte nur verwendet werden, wenn WhatPulse auf einem tragbaren Datenträger (z. B. einem USB-Laufwerk) gespeichert ist.
 Möchten Sie fortfahren?</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2354"/>
-        <location filename="../application.cpp" line="2399"/>
-        <location filename="../application.cpp" line="2405"/>
-        <location filename="../application.cpp" line="2420"/>
+        <location filename="../application.cpp" line="2349"/>
+        <location filename="../application.cpp" line="2394"/>
+        <location filename="../application.cpp" line="2400"/>
+        <location filename="../application.cpp" line="2415"/>
         <source>Portable Mode</source>
         <translation>Portabler Modus</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="2421"/>
+        <location filename="../application.cpp" line="2416"/>
         <source>I rearranged some database files and need to restart myself, see you in a bit!</source>
         <translation>Ich habe einige Datenbankdateien neu geordnet und muss neu starten, bis gleich!</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3713"/>
+        <location filename="../application.cpp" line="3708"/>
         <source>Browser extension connection</source>
         <translation>Verbindung der Browsererweiterung</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="3715"/>
+        <location filename="../application.cpp" line="3710"/>
         <source>%1 browser extension wants to connect.</source>
         <translation>%1 Browsererweiterung möchte sich verbinden.</translation>
     </message>
@@ -1266,386 +1266,218 @@ Bitte überprüfen Sie Ihre Berechtigungen auf: %2</translation>
 <context>
     <name>FeedbackWindow</name>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="52"/>
-        <source>Not sure</source>
-        <translation>Nicht sicher</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="181"/>
-        <source>Kind of feedback</source>
-        <translation>Art des Feedbacks</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="182"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="406"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="407"/>
-        <source>Report a problem</source>
-        <translation>Problem melden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="183"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="423"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="424"/>
-        <source>Suggest a feature</source>
-        <translation>Funktion vorschlagen</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="184"/>
-        <source>Other feedback</source>
-        <translation>Sonstiges Feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="213"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="220"/>
         <source>you@example.com</source>
         <translation>du@beispiel.de</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="214"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="221"/>
         <source>Email address for replies</source>
         <translation>E-Mail-Adresse für Antworten</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="219"/>
-        <source>&amp;Email address</source>
-        <translation>&amp;E-Mail-Adresse</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="236"/>
-        <source>Descriptions can be up to %1 characters, so the rest was left out.</source>
-        <translation>Beschreibungen dürfen höchstens %1 Zeichen lang sein. Der Rest wurde daher weggelassen.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="255"/>
-        <source>How much would this feature help you?</source>
-        <translation>Wie sehr würde dir diese Funktion helfen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="257"/>
-        <source>How much would this &amp;help you?</source>
-        <translation>Wie sehr würde dir das &amp;helfen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="263"/>
-        <source>Diagnostics to include</source>
-        <translation>Beizufügende Diagnosedaten</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="267"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="336"/>
         <source>Log files</source>
         <translation>Protokolldateien</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="274"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="342"/>
         <source>Statistics database</source>
         <translation>Statistikdatenbank</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="295"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="242"/>
         <source>Upload progress</source>
         <translation>Upload-Fortschritt</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="303"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="915"/>
-        <source>Cancel</source>
-        <translation>Abbrechen</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="313"/>
-        <source>Send</source>
-        <translation>Senden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="341"/>
-        <source>Tray icon</source>
-        <translation>Taskleistensymbol</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="342"/>
-        <source>Geek Window</source>
-        <translation>Geek Fenster</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="343"/>
-        <source>Other</source>
-        <translation>Andere</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="348"/>
-        <source>Nice to have</source>
-        <translation>Wäre nett</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="350"/>
-        <source>Important to me</source>
-        <translation>Wichtig für mich</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="352"/>
-        <source>I can't use WhatPulse well without it</source>
-        <translation>Ohne diese Funktion kann ich WhatPulse nicht richtig nutzen</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="409"/>
-        <source>Describe what went wrong and WhatPulse will send it to the developers, together with the diagnostics you select below. Everything you send is only visible to WhatPulse support.</source>
-        <translation>Beschreibe, was schiefgelaufen ist. WhatPulse sendet deine Beschreibung zusammen mit den unten ausgewählten Diagnosedaten an die Entwickler. Alles, was du sendest, ist nur für den WhatPulse-Support sichtbar.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="412"/>
-        <source>&amp;Where did it happen?</source>
-        <translation>&amp;Wo ist es passiert?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="414"/>
-        <source>Where in WhatPulse did the problem happen?</source>
-        <translation>Wo in WhatPulse ist das Problem aufgetreten?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="415"/>
-        <source>&amp;What happened?</source>
-        <translation>&amp;Was ist passiert?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="417"/>
-        <source>What were you doing, what did you expect to happen, and what happened instead?</source>
-        <translation>Was hast du gerade gemacht, was sollte deiner Erwartung nach passieren und was ist stattdessen passiert?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="419"/>
-        <source>Description of the problem</source>
-        <translation>Beschreibung des Problems</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="420"/>
-        <source>Send report</source>
-        <translation>Bericht senden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="426"/>
-        <source>Missing something? Tell the developers what you would like WhatPulse to do. Requests go straight to the people building the app.</source>
-        <translation>Fehlt dir etwas? Sag den Entwicklern, was WhatPulse deiner Meinung nach können sollte. Deine Wünsche gehen direkt an das Team, das die App entwickelt.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="429"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="447"/>
-        <source>&amp;Which part of WhatPulse?</source>
-        <translation>&amp;Um welchen Bereich von WhatPulse geht es?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="431"/>
-        <source>Which part of WhatPulse is the feature about?</source>
-        <translation>Um welchen Bereich von WhatPulse geht es bei der Funktion?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="432"/>
-        <source>&amp;What would you like to see?</source>
-        <translation>&amp;Was würdest du dir wünschen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="434"/>
-        <source>What would you like WhatPulse to do, and how would it help you?</source>
-        <translation>Was sollte WhatPulse deiner Meinung nach tun und wie würde dir das helfen?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="437"/>
-        <source>Description of the feature request</source>
-        <translation>Beschreibung des Funktionswunsches</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="438"/>
-        <source>Send request</source>
-        <translation>Wunsch senden</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="441"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="442"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="453"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="140"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="177"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="258"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="841"/>
         <source>Send feedback</source>
         <translation>Feedback senden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="444"/>
-        <source>Anything else on your mind - a compliment, a question, or a thought about where WhatPulse should go? Send it to the developers here.</source>
-        <translation>Hast du sonst noch etwas auf dem Herzen – ein Lob, eine Frage oder eine Idee dazu, wie sich WhatPulse weiterentwickeln sollte? Schick es den Entwicklern hier.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="449"/>
-        <source>Which part of WhatPulse is the feedback about?</source>
-        <translation>Um welchen Bereich von WhatPulse geht es bei deinem Feedback?</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="450"/>
-        <source>&amp;Your feedback</source>
-        <translation>&amp;Dein Feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="451"/>
-        <source>Tell us what you think.</source>
-        <translation>Sag uns, was du denkst.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="452"/>
-        <source>Your feedback</source>
-        <translation>Dein Feedback</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="516"/>
-        <source>Log files (%1) - what WhatPulse recorded while running. Almost every problem needs these.</source>
-        <translation>Protokolldateien (%1) – darin ist aufgezeichnet, was WhatPulse während des Betriebs erfasst hat. Bei fast allen Problemen werden diese benötigt.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="521"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="518"/>
         <source>Statistics database (%1) - your local statistics. Only needed for problems with wrong or missing numbers.</source>
         <translation>Statistikdatenbank (%1) – deine lokalen Statistiken. Wird nur bei Problemen mit falschen oder fehlenden Zahlen benötigt.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="527"/>
-        <source>Files are compressed before sending, so the upload is a lot smaller than the sizes above. Sending the database can take a while on a slow connection.</source>
-        <translation>Die Dateien werden vor dem Senden komprimiert, daher ist der Upload deutlich kleiner als die oben angegebenen Größen. Bei einer langsamen Verbindung kann das Senden der Datenbank eine Weile dauern.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="532"/>
-        <source>Files are compressed before sending, so the upload is a lot smaller than the sizes above.</source>
-        <translation>Die Dateien werden vor dem Senden komprimiert, daher ist der Upload deutlich kleiner als die oben angegebenen Größen.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="574"/>
-        <source>Please describe the problem in a bit more detail - what you did, and what went wrong.</source>
-        <translation>Bitte beschreibe das Problem etwas genauer – was du getan hast und was schiefgelaufen ist.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="579"/>
-        <source>Please describe the feature in a bit more detail - what it should do, and how it would help you.</source>
-        <translation>Bitte beschreibe die Funktion etwas genauer – was sie tun und wie sie dir helfen sollte.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="583"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="582"/>
         <source>Please write a little more so the developers know what you mean.</source>
         <translation>Bitte schreib etwas mehr, damit die Entwickler wissen, was du meinst.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="593"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="588"/>
         <source>Please enter an email address so the developers can reply.</source>
         <translation>Bitte gib eine E-Mail-Adresse ein, damit die Entwickler dir antworten können.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="602"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="596"/>
         <source>That does not look like a valid email address.</source>
         <translation>Das sieht nicht nach einer gültigen E-Mail-Adresse aus.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="608"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="601"/>
         <source>Please log in to your WhatPulse account first - feedback is filed under your account.</source>
         <translation>Bitte melde dich zuerst bei deinem WhatPulse-Konto an – Feedback wird deinem Konto zugeordnet.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="623"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="616"/>
         <source>Almost there</source>
         <translation>Fast geschafft</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="655"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="644"/>
         <source>Compressing diagnostics...</source>
         <translation>Diagnosedaten werden komprimiert...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="686"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="772"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="716"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="734"/>
         <source>Could not send the feedback</source>
         <translation>Feedback konnte nicht gesendet werden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="687"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="756"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="717"/>
         <source>WhatPulse is not connected to its background service. Please try again in a moment.</source>
         <translation>WhatPulse ist nicht mit seinem Hintergrunddienst verbunden. Bitte versuche es gleich noch einmal.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="693"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="917"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="703"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="848"/>
         <source>Sending...</source>
         <translation>Wird gesendet...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="716"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="182"/>
+        <source>Found a problem, missing a feature, or have something else on your mind? Your message goes straight to the WhatPulse developers.</source>
+        <translation>Hast du ein Problem gefunden, fehlt dir eine Funktion oder liegt dir etwas anderes auf dem Herzen? Deine Nachricht geht direkt an die WhatPulse-Entwickler.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="188"/>
+        <source>&amp;Your message</source>
+        <translation>&amp;Deine Nachricht</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="196"/>
+        <source>Tell us what you think. Reporting a problem? Describe what you were doing, what you expected, and what happened instead.</source>
+        <translation>Schreib uns, was du denkst. Möchtest du ein Problem melden? Beschreibe, was du getan hast, was du erwartet hast und was stattdessen passiert ist.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="198"/>
+        <source>Your message</source>
+        <translation>Deine Nachricht</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="203"/>
+        <source>Messages can be up to %1 characters, so the rest was left out.</source>
+        <translation>Nachrichten dürfen höchstens %1 Zeichen lang sein. Der Rest wurde daher weggelassen.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="226"/>
+        <source>&amp;Email for replies</source>
+        <translation>&amp;E-Mail für Antworten</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="290"/>
+        <source>Include diagnostics</source>
+        <translation>Diagnosedaten einschließen</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="385"/>
+        <source>Hide diagnostics details</source>
+        <translation>Diagnosedetails ausblenden</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="385"/>
+        <source>Show diagnostics details</source>
+        <translation>Diagnosedetails anzeigen</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="513"/>
+        <source>Log files (%1) - what WhatPulse recorded while running. Helps with almost every problem.</source>
+        <translation>Protokolldateien (%1) – was WhatPulse während des Betriebs aufgezeichnet hat. Hilft bei fast jedem Problem.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="522"/>
+        <source>Diagnostics are only visible to WhatPulse support, and are compressed before sending, so the upload is a lot smaller than the sizes above.</source>
+        <translation>Die Diagnosedaten sind nur für den WhatPulse-Support sichtbar und werden vor dem Senden komprimiert. Daher ist der Upload deutlich kleiner als die oben angegebenen Größen.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="525"/>
+        <source>Sending the database can take a while on a slow connection.</source>
+        <translation>Das Senden der Datenbank kann bei einer langsamen Verbindung eine Weile dauern.</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="531"/>
+        <source>Log files and database, %1</source>
+        <translation>Protokolldateien und Datenbank, %1</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="534"/>
+        <source>Log files, %1</source>
+        <translation>Protokolldateien, %1</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="537"/>
+        <source>Database, %1</source>
+        <translation>Datenbank, %1</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="539"/>
+        <source>Nothing attached</source>
+        <translation>Nichts angehängt</translation>
+    </message>
+    <message>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="678"/>
         <source>Could not prepare the diagnostics</source>
         <translation>Diagnosedaten konnten nicht vorbereitet werden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="727"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="833"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="689"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="781"/>
         <source>The diagnostics are too large</source>
         <translation>Die Diagnosedaten sind zu groß</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="742"/>
-        <source>Sending the report...</source>
-        <translation>Bericht wird gesendet...</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="751"/>
+        <source>Your feedback was sent, but the diagnostics could not be attached. Support will contact you if they need them.</source>
+        <translation>Dein Feedback wurde gesendet, aber die Diagnosedaten konnten nicht angehängt werden. Der Support wird dich kontaktieren, falls er sie benötigt.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="755"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="784"/>
-        <source>Could not send the report</source>
-        <translation>Bericht konnte nicht gesendet werden</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="803"/>
+        <source>Your feedback was sent, but the diagnostics did not make it: %1</source>
+        <translation>Dein Feedback wurde gesendet, aber die Diagnosedaten konnten nicht übermittelt werden: %1</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="801"/>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="869"/>
-        <source>Report sent</source>
-        <translation>Bericht gesendet</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="814"/>
+        <source>Thanks, your feedback was sent. The developers read everything that comes in and will reply by email if they need anything else.</source>
+        <translation>Vielen Dank, dein Feedback wurde gesendet. Die Entwickler lesen alle eingehenden Nachrichten und antworten per E-Mail, falls sie noch etwas benötigen.</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="802"/>
-        <source>Your report was sent, but the diagnostics could not be attached. Support will contact you if they need them.</source>
-        <translation>Dein Bericht wurde gesendet, aber die Diagnosedaten konnten nicht angehängt werden. Der Support meldet sich bei dir, falls er sie benötigt.</translation>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="845"/>
+        <source>Sent</source>
+        <translation>Gesendet</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="824"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="771"/>
         <source>Uploaded %1 of %2 files...</source>
         <translation>%1 von %2 Dateien hochgeladen...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="838"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="786"/>
         <source>Uploading diagnostics...</source>
         <translation>Diagnosedaten werden hochgeladen...</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="855"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="802"/>
         <source>Could not upload the diagnostics</source>
         <translation>Diagnosedaten konnten nicht hochgeladen werden</translation>
     </message>
     <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="856"/>
-        <source>Your report was sent, but the diagnostics did not make it: %1</source>
-        <translation>Dein Bericht wurde gesendet, aber die Diagnosedaten konnten nicht übermittelt werden: %1</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="870"/>
-        <source>Thanks for reporting this. Support has everything they need and will get back to you by email.</source>
-        <translation>Vielen Dank für deine Meldung. Der Support hat alle nötigen Informationen und wird sich per E-Mail bei dir melden.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="874"/>
-        <source>Request sent</source>
-        <translation>Wunsch gesendet</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="875"/>
-        <source>Thanks for the suggestion. It went straight to the developers, who read every request.</source>
-        <translation>Vielen Dank für den Vorschlag. Er ging direkt an die Entwickler, die jeden Wunsch lesen.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="879"/>
-        <source>Feedback sent</source>
-        <translation>Feedback gesendet</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="880"/>
-        <source>Thanks for taking the time. The developers read everything that comes in.</source>
-        <translation>Vielen Dank, dass du dir die Zeit genommen hast. Die Entwickler lesen alle eingehenden Nachrichten.</translation>
-    </message>
-    <message>
-        <location filename="../interface/windows/FeedbackWindow.cpp" line="918"/>
+        <location filename="../interface/windows/FeedbackWindow.cpp" line="249"/>
         <source>Close</source>
         <translation>Schließen</translation>
     </message>
@@ -4816,80 +4648,80 @@ Upload: unbekannt</translation>
 <context>
     <name>PermissionsManager</name>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="26"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="90"/>
         <source>Device Control and Data Access</source>
         <translation>Gerätesteuerung und Datenzugriff</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="28"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="92"/>
         <source>Accessibility</source>
         <translation>Bedienungshilfen</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="97"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="161"/>
         <location filename="../interface/mac/permissionsmanager.cpp" line="318"/>
         <source>Restart WhatPulse</source>
         <translation>WhatPulse neustarten</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="100"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="164"/>
         <source>Close</source>
         <translation>Schließen</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="106"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="170"/>
         <location filename="../interface/mac/permissionsmanager.cpp" line="300"/>
         <location filename="../interface/mac/permissionsmanager.cpp" line="321"/>
         <source>Quit WhatPulse</source>
         <translation>WhatPulse beenden</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="160"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="224"/>
         <source>&lt;h1&gt;Setup Permissions&lt;/h1&gt;</source>
         <translation>&lt;h1&gt;Berechtigungen einrichten&lt;/h1&gt;</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="164"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="228"/>
         <source>WhatPulse needs some macOS permissions to count your stats. &lt;br /&gt;Follow the steps below to make sure WhatPulse will work correctly.</source>
         <translation>WhatPulse benötigt einige macOS-Berechtigungen, um Ihre Statistiken anzulegen. &lt;br /&gt;Befolgen Sie die folgenden Schritte, um sicherzustellen, dass WhatPulse korrekt funktioniert.</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="193"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="247"/>
         <source>WhatPulse needs the %1 permission to discover applications.</source>
         <translation>WhatPulse benötigt die Berechtigung „%1“, um Anwendungen zu erkennen.</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="206"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="240"/>
         <source>%1 permission granted</source>
         <translation>Berechtigung „%1“ erteilt</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="211"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="242"/>
         <source>Open %1</source>
         <translation>%1 öffnen</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="238"/>
-        <source>&lt;h2&gt;Input Monitoring&lt;/h2&gt;</source>
-        <translation>&lt;h2&gt;Input-Monitoring&lt;/h2&gt;</translation>
-    </message>
-    <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="243"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="260"/>
         <source>WhatPulse needs permissions to count your keys and clicks.  Don't quit WhatPulse when asked.</source>
         <translation>WhatPulse benötigt die Erlaubnis, Ihre Tastenanschläge und Mausklicks zu zählen.  Beenden Sie WhatPulse nicht, wenn Sie danach gefragt werden.</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="255"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="253"/>
         <source>Input Monitoring permission granted</source>
         <translation>Berechtigung zur Eingabeüberwachung erteilt</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="260"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="255"/>
         <source>Open Input Monitoring</source>
         <translation>Öffne Input-Monitoring</translation>
     </message>
     <message>
-        <location filename="../interface/mac/permissionsmanager.cpp" line="283"/>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="259"/>
+        <source>Input Monitoring</source>
+        <translation>Eingabeüberwachung</translation>
+    </message>
+    <message>
+        <location filename="../interface/mac/permissionsmanager.cpp" line="280"/>
         <source>&lt;center&gt;Here's how it should look: &lt;br /&gt;&lt;br /&gt;&lt;img src=":/mac/preferences_example.png" /&gt;&lt;br /&gt;&lt;br /&gt;If the checkbox is already checked, try removing WhatPulse from the list (use the '-') and adding it again. This can be needed after macOS upgrades.&lt;/center&gt;</source>
         <translation>&lt;center&gt;So sollte es aussehen: &lt;br /&gt;&lt;br /&gt;&lt;img src=":/mac/preferences_example.png" /&gt;&lt;br /&gt;&lt;br /&gt;Wenn das Kontrollkästchen bereits aktiviert ist, versuchen Sie, WhatPulse aus der Liste zu entfernen (verwenden Sie das '-') und fügen Sie es erneut hinzu. Dies kann nach macOS-Updates erforderlich sein.&lt;/center&gt;</translation>
     </message>
@@ -7029,6 +6861,11 @@ Dies wird alle benutzerdefinierten Layouts zurücksetzen!</translation>
         <location filename="../interface/settings/settingstabcontainer.cpp" line="833"/>
         <source>%1 website domains have been marked for metadata re-upload. They will be uploaded shortly.</source>
         <translation>%1 Website-Domains wurden zur erneuten Metadatenerstellung markiert. Sie werden in Kürze hochgeladen.</translation>
+    </message>
+    <message>
+        <location filename="../interface/settings/settingstabcontainer.cpp" line="841"/>
+        <source>Settings</source>
+        <translation>Einstellungen</translation>
     </message>
 </context>
 <context>
